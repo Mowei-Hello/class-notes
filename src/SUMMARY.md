@@ -9,3 +9,4 @@
 - [Week 9](09-agent-security.md)
 - [Week 10](10-robust-evaluation.md)
 - [Week 11](11.1-sandboxed-coding-agent.md)
+- [Week 13](13-harness-optimization.md)
